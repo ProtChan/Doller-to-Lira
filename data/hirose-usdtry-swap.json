@@ -3,7 +3,7 @@
   "seedSource": "https://raw.githubusercontent.com/ProtChan/USDTRY/main/data/usdtry.json",
   "historyStart": "2026-07-01",
   "pair": "USD/TRY",
-  "updatedAt": "2026-12-03T19:37:30.317686Z",
+  "updatedAt": "2026-12-04T10:18:53.096213Z",
   "history": [
     {
       "date": "2026-07-01",
@@ -774,6 +774,13 @@
       "unit": 1000,
       "sellJpy": 127.94,
       "buyJpy": -146.89
+    },
+    {
+      "date": "2026-12-03",
+      "days": 3,
+      "unit": 1000,
+      "sellJpy": 383.33,
+      "buyJpy": -440.12
     }
   ]
 }
